@@ -457,12 +457,25 @@ function HomePage() {
       </div>
       
       <div className="relative z-10 max-w-7xl mx-auto px-3 md:px-4 py-6 md:py-12 font-['PingFang_SC']">
-        {/* 英雄区域 */}
+        {/* 英雄区域：网站二维码放在“谷子江湖”标题右侧 */}
         <div className="mb-8 md:mb-12 text-center">
-          <div className="inline-flex items-center gap-2 md:gap-3 bg-gradient-to-r from-red-600 to-orange-600 bg-clip-text text-transparent mb-2 md:mb-4">
-            <Sword className="w-6 h-6 md:w-8 md:h-8 text-red-500" />
-            <h1 className="text-3xl md:text-5xl font-black tracking-tight">谷子江湖</h1>
-            <Book className="w-6 h-6 md:w-8 md:h-8 text-orange-500" />
+          <div className="flex items-center justify-center gap-3 md:gap-5 mb-2 md:mb-4">
+            <div className="inline-flex items-center gap-2 md:gap-3 bg-gradient-to-r from-red-600 to-orange-600 bg-clip-text text-transparent">
+              <Sword className="w-6 h-6 md:w-8 md:h-8 text-red-500" />
+              <h1 className="text-3xl md:text-5xl font-black tracking-tight">谷子江湖</h1>
+              <Book className="w-6 h-6 md:w-8 md:h-8 text-orange-500" />
+            </div>
+            <div className="flex-shrink-0 bg-white/90 backdrop-blur-sm rounded-xl border border-white/60 shadow-md p-1.5 md:p-2">
+              <img
+                src="/website-qrcode.webp"
+                alt="谷子江湖网站二维码"
+                className="w-16 h-16 md:w-20 md:h-20 object-contain rounded-md"
+                loading="lazy"
+              />
+              <p className="text-[9px] md:text-[10px] font-bold text-stone-500 text-center mt-1 whitespace-nowrap">
+                扫码访问
+              </p>
+            </div>
           </div>
           <p className="text-sm md:text-lg text-stone-600 max-w-2xl mx-auto px-4">
             武林高手的智慧聚集地，切磋武艺，交流心得
@@ -544,27 +557,6 @@ function HomePage() {
           </div>
         </div>
         
-        {/* 网站二维码 - 新增区域，不影响原有功能 */}
-        <div className="mt-8 md:mt-12 mb-8">
-          <div className="max-w-md mx-auto bg-white/80 backdrop-blur-sm rounded-2xl border border-white/50 shadow-lg p-5 md:p-7 text-center">
-            <h2 className="text-lg md:text-xl font-black text-stone-800 mb-2">
-              扫码访问谷子江湖
-            </h2>
-            <p className="text-sm text-stone-500 mb-4">
-              使用手机扫描二维码，快速打开网站
-            </p>
-            <img
-              src="/website-qrcode.webp"
-              alt="谷子江湖网站二维码"
-              className="w-44 h-44 md:w-52 md:h-52 mx-auto object-contain rounded-xl"
-              loading="lazy"
-            />
-            <p className="text-xs text-stone-400 mt-3">
-              谷子江湖 · 武林高手的智慧聚集地
-            </p>
-          </div>
-        </div>
-
         {/* 底部 CTA */}
         <div className="mt-8 md:mt-12 text-center pb-8">
             <Link 
