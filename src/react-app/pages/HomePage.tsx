@@ -476,6 +476,17 @@ function HomePage() {
                 扫码访问
               </p>
             </div>
+            <div className="flex-shrink-0 bg-white/90 backdrop-blur-sm rounded-xl border border-white/60 shadow-md p-1.5 md:p-2">
+              <img
+                src="/app-download-qrcode.png"
+                alt="谷子江湖 APP 下载二维码"
+                className="w-16 h-16 md:w-20 md:h-20 object-contain rounded-md"
+                loading="lazy"
+              />
+              <p className="text-[9px] md:text-[10px] font-bold text-stone-500 text-center mt-1 whitespace-nowrap">
+                APP 下载
+              </p>
+            </div>
           </div>
           <p className="text-sm md:text-lg text-stone-600 max-w-2xl mx-auto px-4">
             武林高手的智慧聚集地，切磋武艺，交流心得
@@ -566,6 +577,21 @@ function HomePage() {
               <Zap size={20} />
               <span className="text-lg">立即加入讨论</span>
             </Link>
+        </div>
+        {/* 网站 APP 下载 */}
+        <div className="mt-6 md:mt-8 mb-8 text-center">
+          <a
+            href="https://wprclnimcdjsrnqfgmnv.supabase.co/storage/v1/object/public/storgapp/story.apk"
+            target="_blank"
+            rel="noopener noreferrer"
+            className="inline-flex flex-col items-center gap-2 px-6 py-4 bg-white/90 backdrop-blur-sm border border-orange-100 rounded-2xl shadow-lg hover:shadow-xl hover:-translate-y-1 transition-all duration-300"
+          >
+            <span className="text-lg md:text-xl font-black text-stone-800">网站 APP 下载</span>
+            <span className="text-xs md:text-sm text-stone-500">点击下载安卓版安装包（APK）</span>
+            <span className="inline-flex items-center justify-center px-6 py-2 bg-gradient-to-r from-red-600 to-orange-600 text-white rounded-xl font-bold text-sm">
+              立即下载 APP
+            </span>
+          </a>
         </div>
       </div>
     </div>
