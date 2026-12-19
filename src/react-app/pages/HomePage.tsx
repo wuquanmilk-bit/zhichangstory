@@ -544,6 +544,27 @@ function HomePage() {
           </div>
         </div>
         
+        {/* 网站二维码 - 新增区域，不影响原有功能 */}
+        <div className="mt-8 md:mt-12 mb-8">
+          <div className="max-w-md mx-auto bg-white/80 backdrop-blur-sm rounded-2xl border border-white/50 shadow-lg p-5 md:p-7 text-center">
+            <h2 className="text-lg md:text-xl font-black text-stone-800 mb-2">
+              扫码访问谷子江湖
+            </h2>
+            <p className="text-sm text-stone-500 mb-4">
+              使用手机扫描二维码，快速打开网站
+            </p>
+            <img
+              src="/website-qrcode.webp"
+              alt="谷子江湖网站二维码"
+              className="w-44 h-44 md:w-52 md:h-52 mx-auto object-contain rounded-xl"
+              loading="lazy"
+            />
+            <p className="text-xs text-stone-400 mt-3">
+              谷子江湖 · 武林高手的智慧聚集地
+            </p>
+          </div>
+        </div>
+
         {/* 底部 CTA */}
         <div className="mt-8 md:mt-12 text-center pb-8">
             <Link 
