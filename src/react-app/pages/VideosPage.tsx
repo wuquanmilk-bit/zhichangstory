@@ -41,8 +41,8 @@ export default function VideosPage() {
     <div className="max-w-7xl mx-auto px-4 pb-20">
       <div className="mb-10 mt-6 flex justify-between items-end">
         <div>
-          <h1 className="text-4xl font-black text-gray-900 tracking-tight">职场视频</h1>
-          <p className="text-gray-500 mt-2 font-medium">看职场干货，涨实战经验</p>
+          <h1 className="text-4xl font-black text-gray-900 tracking-tight">谷子视频</h1>
+          <p className="text-gray-500 mt-2 font-medium">看谷子干货，涨实战经验</p>
         </div>
         {/* 提示审核机制 */}
         <div className="hidden md:flex items-center gap-2 px-4 py-2 bg-blue-50 text-blue-600 rounded-xl text-xs font-bold border border-blue-100">
@@ -108,7 +108,7 @@ export default function VideosPage() {
                     </div>
                   </div>
                   
-                  {/* 小标签：谷子小说/职场视频 */}
+                  {/* 小标签：谷子小说/谷子视频 */}
                   <span className="px-2 py-1 bg-gray-50 text-gray-400 text-[10px] font-bold rounded-lg border border-gray-100">
                     视频
                   </span>

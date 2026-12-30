@@ -11,7 +11,7 @@ export default function Navbar() {
           <div className="flex items-center">
             <Link to="/" className="flex items-center">
               <div className="h-8 w-8 bg-gradient-to-r from-blue-600 to-purple-600 rounded-lg mr-2"></div>
-              <span className="text-xl font-bold text-gray-900">职场story</span>
+              <span className="text-xl font-bold text-gray-900">谷子story</span>
             </Link>
           </div>
           <div className="hidden md:flex items-center space-x-8">

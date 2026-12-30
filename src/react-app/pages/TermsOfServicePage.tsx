@@ -22,7 +22,7 @@ export default function TermsOfServicePage() {
               接受条款
             </h2>
             <p className="text-gray-700 mb-4">
-              欢迎使用职场Story！通过访问或使用我们的服务，您同意受本服务条款的约束。如果您不同意这些条款，请不要使用我们的服务。
+              欢迎使用谷子Story！通过访问或使用我们的服务，您同意受本服务条款的约束。如果您不同意这些条款，请不要使用我们的服务。
             </p>
             <p className="text-gray-700">
               我们保留随时修改这些条款的权利。您有责任定期查看这些条款。继续使用服务即表示您接受任何修改。
@@ -82,7 +82,7 @@ export default function TermsOfServicePage() {
             <h2 className="text-2xl font-semibold text-gray-900 mb-4">知识产权</h2>
             <div className="space-y-4 text-gray-700">
               <p>服务及其原始内容、功能、外观和设计是我们和/或许可方的专有财产。未经我们明确书面许可，您不得复制、修改、分发或创建衍生作品。</p>
-              <p>职场Story名称和徽标是我们的商标。未经我们事先书面许可，您不得使用这些商标。</p>
+              <p>谷子Story名称和徽标是我们的商标。未经我们事先书面许可，您不得使用这些商标。</p>
             </div>
           </div>
 

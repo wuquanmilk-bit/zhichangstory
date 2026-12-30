@@ -25,7 +25,7 @@ TagItem.displayName = 'TagItem';
 // 热门标签组件
 const PopularTags = memo(({ tags, onAddTag, disabled }) => (
   <div className="flex flex-wrap gap-2">
-    {['React', 'JavaScript', 'TypeScript', '职场', '面试', '技术', 'Vue', 'Node.js', '前端', '后端'].map((tag) => (
+    {['React', 'JavaScript', 'TypeScript', '谷子', '面试', '技术', 'Vue', 'Node.js', '前端', '后端'].map((tag) => (
       <button
         type="button"
         key={tag}
@@ -406,7 +406,7 @@ function AskQuestionPage() {
 
   // 使用 useMemo 缓存热门标签
   const popularTags = useMemo(() => (
-    ['React', 'JavaScript', 'TypeScript', '职场', '面试', '技术']
+    ['React', 'JavaScript', 'TypeScript', '谷子', '面试', '技术']
   ), []);
 
   // 计算问题质量评分

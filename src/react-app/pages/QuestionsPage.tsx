@@ -60,7 +60,7 @@ const QuestionCard = memo(({ question, index }) => {
       'TypeScript': 'bg-gradient-to-r from-blue-500 to-indigo-600',
       '前端': 'bg-gradient-to-r from-emerald-500 to-teal-600',
       '后端': 'bg-gradient-to-r from-red-500 to-rose-600',
-      '职场': 'bg-gradient-to-r from-purple-500 to-fuchsia-600',
+      '谷子': 'bg-gradient-to-r from-purple-500 to-fuchsia-600',
       '面试': 'bg-gradient-to-r from-orange-500 to-amber-600',
       '默认': 'bg-gradient-to-r from-stone-500 to-stone-700'
     };

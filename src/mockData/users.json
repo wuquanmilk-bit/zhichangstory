@@ -195,7 +195,7 @@
     "displayName": "上班族小王",
     "email": "xiaowang@example.com",
     "avatar": "https://api.dicebear.com/7.x/avataaars/svg?seed=小王",
-    "bio": "产品经理，爱读书，喜欢分享职场经验",
+    "bio": "产品经理，爱读书，喜欢分享谷子经验",
     "role": "user",
     "stats": {
       "followers": 85,
@@ -207,7 +207,7 @@
       "views": 1200
     },
     "tags": [
-      "职场",
+      "谷子",
       "产品经理",
       "读书"
     ],

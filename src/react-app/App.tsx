@@ -52,7 +52,7 @@ const ContactUsPage = lazy(() => import("./pages/ContactUsPage"));
 const PageLoader = () => (
   <div className="flex flex-col justify-center items-center p-20 text-gray-400 animate-pulse">
     <div className="w-12 h-12 border-4 border-blue-500 border-t-transparent rounded-full animate-spin mb-4"></div>
-    <p className="font-medium text-sm">职场内容加载中...</p>
+    <p className="font-medium text-sm">谷子内容加载中...</p>
   </div>
 );
 
@@ -118,7 +118,7 @@ function AppContent() {
         <div className="max-w-7xl mx-auto px-4 flex justify-between h-16 items-center">
           <div className="flex items-center gap-8">
             <Link to="/" className="text-2xl font-black bg-clip-text text-transparent bg-gradient-to-r from-blue-600 to-purple-600">
-              职场Story
+              谷子Story
             </Link>
             
             <div className="hidden md:flex space-x-6">

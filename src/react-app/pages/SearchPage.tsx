@@ -326,7 +326,7 @@ export default function SearchPage() {
         <div className="bg-white rounded-xl border p-8">
           <h3 className="text-xl font-semibold text-gray-900 mb-4">热门搜索</h3>
           <div className="flex flex-wrap gap-3">
-            {['职场', 'React', '面试', 'TypeScript', '前端', '程序员', '工作', '技术', '成长'].map((tag) => (
+            {['谷子', 'React', '面试', 'TypeScript', '前端', '程序员', '工作', '技术', '成长'].map((tag) => (
               <Link
                 key={tag}
                 to={`/search?q=${encodeURIComponent(tag)}`}

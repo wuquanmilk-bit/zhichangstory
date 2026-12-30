@@ -615,7 +615,7 @@ function WritePage() {
                 <div className="break-word no-overflow">
                   <p className="text-sm text-gray-600 mb-2 break-word">热门标签：</p>
                   <div className="flex flex-wrap gap-2 no-overflow">
-                    {['玄幻', '都市', '言情', '科幻', '历史', '谷子', '职场', '穿越'].map((tag) => (
+                    {['玄幻', '都市', '言情', '科幻', '历史', '谷子', '谷子', '穿越'].map((tag) => (
                       <button
                         type="button"
                         key={tag}

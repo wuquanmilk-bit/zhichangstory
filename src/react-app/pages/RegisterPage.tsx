@@ -37,7 +37,7 @@ export default function RegisterPage() {
   const termsPages = [
     `
       <h4 class="font-bold text-gray-900 mb-2">服务条款 - 第一页</h4>
-      <p class="mb-2">欢迎注册职场Story平台（以下简称"本平台"）。在注册前，请您仔细阅读以下条款。</p>
+      <p class="mb-2">欢迎注册谷子Story平台（以下简称"本平台"）。在注册前，请您仔细阅读以下条款。</p>
       <p class="mb-2">1. 您必须年满16周岁才能注册和使用本平台服务。</p>
       <p class="mb-2">2. 您承诺提供真实、准确的注册信息，并对您的账户安全负责。</p>
       <p>3. 您不得利用本平台从事任何违法违规活动，包括但不限于传播不良信息、侵犯他人权益等。</p>
@@ -54,7 +54,7 @@ export default function RegisterPage() {
       <p class="mb-2">8. 您可以随时注销账户，但注销后部分数据可能无法恢复，请谨慎操作。</p>
       <p class="mb-2">9. 本平台提供的服务可能包含第三方链接，对于第三方服务本平台不承担责任。</p>
       <p class="mb-2">10. 您理解并同意，本平台在维护、升级系统时可能会暂停部分服务，并会提前通知。</p>
-      <p>11. 本服务条款的最终解释权归职场Story平台所有，如有疑问请联系客服。</p>
+      <p>11. 本服务条款的最终解释权归谷子Story平台所有，如有疑问请联系客服。</p>
     `
   ];
 
@@ -390,18 +390,18 @@ export default function RegisterPage() {
         <div className="relative z-10">
           <div className="flex items-center space-x-2 mb-12">
             <BookOpen className="h-8 w-8" />
-            <span className="text-2xl font-black tracking-tighter">职场Story</span>
+            <span className="text-2xl font-black tracking-tighter">谷子Story</span>
           </div>
           
           <h2 className="text-5xl font-black leading-tight mb-8">
             加入我们，<br />
-            书写你的你的职场传奇。
+            书写你的你的谷子传奇。
           </h2>
           
           <div className="space-y-6">
             {[
-              { icon: <Star className="h-6 w-6" />, title: "深度精品小说", desc: "解锁全部职场逆袭连载章节" },
-              { icon: <MessageSquare className="h-6 w-6" />, title: "专业问答社区", desc: "与万千千职场精英在线交流" },
+              { icon: <Star className="h-6 w-6" />, title: "深度精品小说", desc: "解锁全部谷子逆袭连载章节" },
+              { icon: <MessageSquare className="h-6 w-6" />, title: "专业问答社区", desc: "与万千千谷子精英在线交流" },
               { icon: <CheckCircle className="h-6 w-6" />, title: "独家实战经验", desc: "获取最前沿的行业避坑指南" }
             ].map((item, i) => (
               <div key={i} className="flex items-start space-x-4 bg-white/10 backdrop-blur-md p-6 rounded-2xl border border-white/10 hover:bg-white/15 transition-all">
@@ -416,7 +416,7 @@ export default function RegisterPage() {
         </div>
         
         <div className="relative z-10 mt-12 text-white/50 text-sm font-medium">
-          © 2025 职场Story · 深度内容驱动成长
+          © 2025 谷子Story · 深度内容驱动成长
         </div>
 
         {/* 装饰性背景圆圈 */}
@@ -429,7 +429,7 @@ export default function RegisterPage() {
         <div className="max-w-md w-full">
           <div className="mb-10 text-center md:text-left">
             <h2 className="text-3xl font-black text-gray-900 mb-2">免费创建账号</h2>
-            <p className="text-gray-500 font-medium">只需几秒钟，开启你的职场进阶之旅</p>
+            <p className="text-gray-500 font-medium">只需几秒钟，开启你的谷子进阶之旅</p>
           </div>
 
           <form className="space-y-5" onSubmit={handleSubmit}>
@@ -559,7 +559,7 @@ export default function RegisterPage() {
                   : "bg-blue-600 text-white hover:bg-blue-700 shadow-blue-100 active:scale-[0.98]"
               }`}
             >
-              {loading ? "正在开启职场之旅..." : <><UserPlus className="h-5 w-5 mr-2" /> 立即加入职场Story</>}
+              {loading ? "正在开启谷子之旅..." : <><UserPlus className="h-5 w-5 mr-2" /> 立即加入谷子Story</>}
             </button>
           </form>
 

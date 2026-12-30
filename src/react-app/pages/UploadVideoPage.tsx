@@ -156,7 +156,7 @@ export default function UploadVideoPage() {
             <UploadCloud className="h-8 w-8 text-blue-600" />
             视频投稿
           </h1>
-          <p className="text-gray-500 text-sm mt-1">分享你的职场经验，成为意见领袖</p>
+          <p className="text-gray-500 text-sm mt-1">分享你的谷子经验，成为意见领袖</p>
         </div>
       </div>
 

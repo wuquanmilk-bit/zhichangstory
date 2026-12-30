@@ -21,7 +21,7 @@ export default function ContentCard({ type, data }: ContentCardProps) {
             <span className="bg-purple-100 text-purple-600 p-1.5 rounded-lg"><BookOpen size={16} /></span>
           )}
           <span className="text-xs font-bold text-gray-400 uppercase tracking-wider">
-            {type === 'question' ? '职场问答' : '职场story'}
+            {type === 'question' ? '谷子问答' : '谷子story'}
           </span>
         </div>
         
